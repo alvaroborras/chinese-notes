@@ -6,3 +6,5 @@ __pycache__/
 *.pdf
 
 .quiet/
+
+HSK1/*.xml
