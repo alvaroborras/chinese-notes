@@ -22,7 +22,7 @@ In a plain description such as 我很高兴 (*Wǒ hěn gāoxìng*), 很 can soun
 
 ## Vocabulary
 
-[▶ Listen to vocabulary](../audio/lesson-02-vocabulary.wav)
+<audio controls preload="none" src="../audio/lesson-02-vocabulary.wav"></audio>
 
 | Hanzi | Pinyin | English |
 |---|---|---|
@@ -45,7 +45,7 @@ In a plain description such as 我很高兴 (*Wǒ hěn gāoxìng*), 很 can soun
 
 ## Dialogue
 
-[▶ Listen to dialogue](../audio/lesson-02-dialogue.wav)
+<audio controls preload="none" src="../audio/lesson-02-dialogue.wav"></audio>
 
 **A:** 你好！请问，你叫什么名字？  
 *Nǐ hǎo! Qǐngwèn, nǐ jiào shénme míngzi?*  
@@ -65,7 +65,7 @@ Nice to meet you too!
 
 ## Culture corner: Country names
 
-[▶ Listen to country names](../audio/lesson-02-country-names.wav)
+<audio controls preload="none" src="../audio/lesson-02-country-names.wav"></audio>
 
 | Hanzi | Pinyin | English |
 |---|---|---|
