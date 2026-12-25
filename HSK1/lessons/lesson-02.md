@@ -24,26 +24,26 @@ In a plain description such as 我很高兴 (*Wǒ hěn gāoxìng*), 很 can soun
 
 | Hanzi | Pinyin | English |
 |---|---|---|
-| 请问 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-01-qingwen.wav"></audio> | qǐngwèn | excuse me, may I ask |
-| 你 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-02-ni.wav"></audio> | nǐ | you (singular) |
-| 叫 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-03-jiao.wav"></audio> | jiào | to be called (when giving a name) |
-| 什么 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-04-shenme.wav"></audio> | shénme | what |
-| 名字 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-05-mingzi.wav"></audio> | míngzi | name |
-| 我 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-06-wo.wav"></audio> | wǒ | I, me |
-| 不 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-07-bu.wav"></audio> | bù | not |
-| 是 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-08-shi.wav"></audio> | shì | to be (am, is, are) |
-| 对不起 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-09-duibuqi.wav"></audio> | duìbuqǐ | I'm sorry |
-| 没关系 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-10-meiguanxi.wav"></audio> | méi guānxi | that's all right, no problem |
-| 不好意思 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-11-buhaoyisi.wav"></audio> | bù hǎoyìsi | excuse me, sorry (often for a small interruption or inconvenience) |
-| 没事 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-12-meishi.wav"></audio> | méi shì | it's okay, no worries |
-| 很 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-13-hen.wav"></audio> | hěn | very (often weaker in a plain description) |
-| 高兴 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-14-gaoxing.wav"></audio> | gāoxìng | glad, happy |
-| 认识 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-15-renshi.wav"></audio> | rènshi | to know someone, to meet someone |
-| 也 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-16-ye.wav"></audio> | yě | also, too |
+| 请问 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-01-qingwen.mp3"></audio> | qǐngwèn | excuse me, may I ask |
+| 你 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-02-ni.mp3"></audio> | nǐ | you (singular) |
+| 叫 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-03-jiao.mp3"></audio> | jiào | to be called (when giving a name) |
+| 什么 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-04-shenme.mp3"></audio> | shénme | what |
+| 名字 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-05-mingzi.mp3"></audio> | míngzi | name |
+| 我 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-06-wo.mp3"></audio> | wǒ | I, me |
+| 不 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-07-bu.mp3"></audio> | bù | not |
+| 是 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-08-shi.mp3"></audio> | shì | to be (am, is, are) |
+| 对不起 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-09-duibuqi.mp3"></audio> | duìbuqǐ | I'm sorry |
+| 没关系 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-10-meiguanxi.mp3"></audio> | méi guānxi | that's all right, no problem |
+| 不好意思 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-11-buhaoyisi.mp3"></audio> | bù hǎoyìsi | excuse me, sorry (often for a small interruption or inconvenience) |
+| 没事 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-12-meishi.mp3"></audio> | méi shì | it's okay, no worries |
+| 很 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-13-hen.mp3"></audio> | hěn | very (often weaker in a plain description) |
+| 高兴 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-14-gaoxing.mp3"></audio> | gāoxìng | glad, happy |
+| 认识 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-15-renshi.mp3"></audio> | rènshi | to know someone, to meet someone |
+| 也 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-word-16-ye.mp3"></audio> | yě | also, too |
 
 ## Dialogue
 
-<audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-dialogue-paused.wav"></audio>
+<audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-dialogue-paused.mp3"></audio>
 
 **A:** 你好！请问，你叫什么名字？  
 *Nǐ hǎo! Qǐngwèn, nǐ jiào shénme míngzi?*  
@@ -63,7 +63,7 @@ Nice to meet you too!
 
 ## Culture corner: Country names
 
-<audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-country-names.wav"></audio>
+<audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-02-country-names.mp3"></audio>
 
 | Hanzi | Pinyin | English |
 |---|---|---|

@@ -10,8 +10,8 @@ HSK1/
     lesson-01.md
     lesson-02.md
   audio/
-    lesson-01-vocabulary.wav
-    lesson-01-dialogue.wav
+    lesson-01-word-01-nihao.mp3
+    lesson-01-dialogue.mp3
   media-catalog.md
 HSK2/
   lessons/
@@ -42,35 +42,39 @@ Keep lesson content focused on concepts and material to review. Do not add pract
 
 ## Audio workflow
 
-Use **OmniVoice** for all generated speech audio in this repository. Keep the model consistent across lessons. Do not switch TTS model without updating this policy and the catalog.
+Use Microsoft Edge neural TTS through `edge-tts` for all generated speech. Keep one selected voice for vocabulary across lessons. For dialogue, use a distinct voice per speaker and preserve speaker assignments across lessons. Update this policy and the media catalog if the model or voice assignments change.
 
-Generate a batch with `scripts/generate_audio.py`. Put all desired clips in one JSON manifest and run one command so the model loads once for the whole batch. The first run downloads and initializes the model. Later runs reuse the local Hugging Face cache. On Apple Silicon, the local environment used here is `.venv-omnivoice` and the command is `.venv-omnivoice/bin/python scripts/generate_audio.py manifest.json`. Keep the model cache between sessions.
+Generate clips in a batch with `scripts/generate_audio.py`. The script requests each clip concurrently and assembles dialogue turns with pauses. On this machine, use `.venv-omnivoice/bin/python scripts/generate_audio.py manifest.json`. The environment name is historical. It contains `edge-tts` and `pydub`.
 
 Example manifest:
 
 ```json
 {
   "clips": [
-    {"output": "HSK2/audio/lesson-01-vocabulary.wav", "text": "你好。谢谢。"},
-    {"output": "HSK2/audio/lesson-01-dialogue.wav", "text": "你好！你叫什么名字？"}
+    {"output": "HSK2/audio/lesson-01-word-01-nihao.mp3", "text": "你好。"},
+    {
+      "output": "HSK2/audio/lesson-01-dialogue.mp3",
+      "pause_seconds": 1.5,
+      "turns": [
+        {"text": "你好！", "voice": "zh-CN-XiaoxiaoNeural"},
+        {"text": "你好！", "voice": "zh-CN-YunxiNeural"}
+      ]
+    }
   ]
 }
 ```
 
-The script loads the model once and generates each requested output in sequence. For each lesson, create separate vocabulary and dialogue audio when those sections exist. Use descriptive, stable filenames:
+Vocabulary defaults to `zh-CN-XiaoxiaoNeural`. Dialogue entries specify a voice for each turn. The script assembles dialogue turns with the requested pause duration. Use short stable filenames such as `lesson-01-word-01-nihao.mp3` and `lesson-01-dialogue.mp3` in the matching level's `audio/` folder.
 
-- `lesson-01-vocabulary.wav`
-- `lesson-01-dialogue.wav`
-
-Place audio in the matching level's `audio/` folder. Embed it next to the corresponding section with a relative link:
+Embed each clip next to its lesson item with an inline player and a relative path:
 
 ```markdown
-[▶ Listen to vocabulary](../audio/lesson-01-vocabulary.wav)
+<audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-01-word-01-nihao.mp3"></audio>
 ```
 
-For each audio file, add a row to that level's `media-catalog.md` recording its path, lesson and section, spoken content, language, TTS model/version, generation date, and any generation settings needed to reproduce it. Keep the catalog text-specific enough to identify and reuse an existing clip rather than generating a duplicate. If a clip is regenerated, update the existing row and replace the old file at the same path.
+For each final audio file, add a row to that level's `media-catalog.md` with its path, lesson and section, spoken content, language, model/version, voice, and generation date. Do not catalog temporary dialogue turn files. Reuse an existing file when its spoken content and voice match exactly.
 
-Audio should speak Mandarin Hanzi only unless a lesson explicitly teaches another spoken language. Do not read the English glosses as part of Mandarin vocabulary tracks. Keep the spoken sequence aligned with the lesson's displayed order.
+Audio should speak Mandarin Hanzi only unless a lesson explicitly teaches another spoken language. Do not read English glosses in Mandarin vocabulary tracks. Keep the spoken sequence aligned with the lesson.
 
 ## Adding a lesson
 
@@ -83,4 +87,4 @@ Audio should speak Mandarin Hanzi only unless a lesson explicitly teaches anothe
 
 ## Existing audio status
 
-Lessons 1 and 2 currently have vocabulary audio, Lesson 2 has dialogue audio, and its country-name section has a separate track. The local OmniVoice environment and model cache are machine-specific and excluded from Git.
+Lessons 1 and 2 use Edge neural TTS MP3 clips. Vocabulary uses zh-CN-XiaoxiaoNeural. Lesson 2 dialogue alternates zh-CN-XiaoxiaoNeural and zh-CN-YunxiNeural with pauses. The local Python environment is machine-specific and excluded from Git.
