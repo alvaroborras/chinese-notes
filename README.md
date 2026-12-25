@@ -66,7 +66,7 @@ Example manifest:
 
 Vocabulary defaults to `zh-CN-XiaoxiaoNeural`. Dialogue entries specify a voice for each turn. The script assembles dialogue turns with the requested pause duration. Use short stable filenames such as `lesson-01-word-01-nihao.mp3` and `lesson-01-dialogue.mp3` in the matching level's `audio/` folder.
 
-Embed each clip next to its lesson item with an inline player and a relative path:
+Keep vocabulary and reference tables limited to text. Place inline audio players in their own Markdown paragraphs immediately after the table or under a clearly named audio subheading. Audio controls inside table cells may not render consistently in Quiet or Obsidian. Use a relative path:
 
 ```markdown
 <audio controls preload="none" style="width: 180px; min-width: 180px;" src="../audio/lesson-01-word-01-nihao.mp3"></audio>
