@@ -44,7 +44,20 @@ Keep lesson content focused on concepts and material to review. Do not add pract
 
 Use **OmniVoice** for all generated speech audio in this repository. Keep the model consistent across lessons. Do not switch TTS model without updating this policy and the catalog.
 
-For each lesson, create separate vocabulary and dialogue audio when those sections exist. Use descriptive, stable filenames:
+Generate a batch with `scripts/generate_audio.py`. Put all desired clips in one JSON manifest and run one command so the model loads once for the whole batch. The first run downloads and initializes the model. Later runs reuse the local Hugging Face cache. On Apple Silicon, the local environment used here is `.venv-omnivoice` and the command is `.venv-omnivoice/bin/python scripts/generate_audio.py manifest.json`. Keep the model cache between sessions.
+
+Example manifest:
+
+```json
+{
+  "clips": [
+    {"output": "HSK2/audio/lesson-01-vocabulary.wav", "text": "你好。谢谢。"},
+    {"output": "HSK2/audio/lesson-01-dialogue.wav", "text": "你好！你叫什么名字？"}
+  ]
+}
+```
+
+The script loads the model once and generates each requested output in sequence. For each lesson, create separate vocabulary and dialogue audio when those sections exist. Use descriptive, stable filenames:
 
 - `lesson-01-vocabulary.wav`
 - `lesson-01-dialogue.wav`
@@ -70,4 +83,4 @@ Audio should speak Mandarin Hanzi only unless a lesson explicitly teaches anothe
 
 ## Existing audio status
 
-Audio generation for Lessons 1 and 2 is pending. OmniVoice was installed in a local virtual environment during setup, and its model initialization was started, but no completed audio has been verified or cataloged. Local model files and the virtual environment are machine-specific and are excluded from Git.
+Lessons 1 and 2 currently have vocabulary audio, Lesson 2 has dialogue audio, and its country-name section has a separate track. The local OmniVoice environment and model cache are machine-specific and excluded from Git.

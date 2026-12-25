@@ -22,6 +22,8 @@ In a plain description such as 我很高兴 (*Wǒ hěn gāoxìng*), 很 can soun
 
 ## Vocabulary
 
+[▶ Listen to vocabulary](../audio/lesson-02-vocabulary.wav)
+
 | Hanzi | Pinyin | English |
 |---|---|---|
 | 请问 | qǐngwèn | excuse me, may I ask |
@@ -43,6 +45,8 @@ In a plain description such as 我很高兴 (*Wǒ hěn gāoxìng*), 很 can soun
 
 ## Dialogue
 
+[▶ Listen to dialogue](../audio/lesson-02-dialogue.wav)
+
 **A:** 你好！请问，你叫什么名字？  
 *Nǐ hǎo! Qǐngwèn, nǐ jiào shénme míngzi?*  
 Hello! May I ask your name?
@@ -60,6 +64,8 @@ Nice to meet you!
 Nice to meet you too!
 
 ## Culture corner: Country names
+
+[▶ Listen to country names](../audio/lesson-02-country-names.wav)
 
 | Hanzi | Pinyin | English |
 |---|---|---|

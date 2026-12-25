@@ -14,6 +14,8 @@ Use 您 (*nín*) to address one person politely. When greeting a group, 你们�
 
 ## Vocabulary
 
+[▶ Listen to vocabulary](../audio/lesson-01-vocabulary.wav)
+
 | Hanzi | Pinyin | English |
 |---|---|---|
 | 你好 | nǐ hǎo | hello |
