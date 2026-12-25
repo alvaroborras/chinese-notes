@@ -184,6 +184,95 @@ Several vocabulary words combine naturally in short descriptions. 工作 can mea
 
 <audio controls preload="none" style="width: 220px;" src="../audio/lesson-03-word-18-xiang.mp3"></audio>
 
+### Relatives
+
+Chinese sibling terms distinguish older from younger brothers and sisters. Grandparent terms also distinguish the father's side from the mother's side. 爷爷 and 奶奶 refer to paternal grandparents, while 外公 and 外婆 refer to maternal grandparents.
+
+| Hanzi | Pinyin | English |
+|---|---|---|
+| 哥哥 | gēge | older brother |
+| 弟弟 | dìdi | younger brother |
+| 兄弟 | xiōngdì | brothers; male siblings |
+| 儿子 | érzi | son |
+| 女儿 | nǚ'ér | daughter |
+| 孩子 | háizi | child; children |
+| 父母 | fùmǔ | parents |
+| 爸爸 | bàba | dad; father |
+| 妈妈 | māma | mom; mother |
+| 爷爷 | yéye | paternal grandfather |
+| 奶奶 | nǎinai | paternal grandmother |
+| 外公 | wàigōng | maternal grandfather |
+| 外婆 | wàipó | maternal grandmother |
+| 长辈 | zhǎngbèi | elder; older generation |
+| 亲戚 | qīnqi | relative |
+| 家人 | jiārén | family; family member |
+
+#### Relatives audio
+
+**哥哥** (*gēge*)
+
+<audio controls preload="none" style="width: 220px;" src="../audio/lesson-03-relative-19-gege.mp3"></audio>
+
+**弟弟** (*dìdi*)
+
+<audio controls preload="none" style="width: 220px;" src="../audio/lesson-03-relative-20-didi.mp3"></audio>
+
+**兄弟** (*xiōngdì*)
+
+<audio controls preload="none" style="width: 220px;" src="../audio/lesson-03-relative-21-xiongdi.mp3"></audio>
+
+**儿子** (*érzi*)
+
+<audio controls preload="none" style="width: 220px;" src="../audio/lesson-03-relative-22-erzi.mp3"></audio>
+
+**女儿** (*nǚ'ér*)
+
+<audio controls preload="none" style="width: 220px;" src="../audio/lesson-03-relative-23-nuer.mp3"></audio>
+
+**孩子** (*háizi*)
+
+<audio controls preload="none" style="width: 220px;" src="../audio/lesson-03-relative-24-haizi.mp3"></audio>
+
+**父母** (*fùmǔ*)
+
+<audio controls preload="none" style="width: 220px;" src="../audio/lesson-03-relative-25-fumu.mp3"></audio>
+
+**爸爸** (*bàba*)
+
+<audio controls preload="none" style="width: 220px;" src="../audio/lesson-03-relative-26-baba.mp3"></audio>
+
+**妈妈** (*māma*)
+
+<audio controls preload="none" style="width: 220px;" src="../audio/lesson-03-relative-27-mama.mp3"></audio>
+
+**爷爷** (*yéye*)
+
+<audio controls preload="none" style="width: 220px;" src="../audio/lesson-03-relative-28-yeye.mp3"></audio>
+
+**奶奶** (*nǎinai*)
+
+<audio controls preload="none" style="width: 220px;" src="../audio/lesson-03-relative-29-nainai.mp3"></audio>
+
+**外公** (*wàigōng*)
+
+<audio controls preload="none" style="width: 220px;" src="../audio/lesson-03-relative-30-waigong.mp3"></audio>
+
+**外婆** (*wàipó*)
+
+<audio controls preload="none" style="width: 220px;" src="../audio/lesson-03-relative-31-waipo.mp3"></audio>
+
+**长辈** (*zhǎngbèi*)
+
+<audio controls preload="none" style="width: 220px;" src="../audio/lesson-03-relative-32-zhangbei.mp3"></audio>
+
+**亲戚** (*qīnqi*)
+
+<audio controls preload="none" style="width: 220px;" src="../audio/lesson-03-relative-33-qinqi.mp3"></audio>
+
+**家人** (*jiārén*)
+
+<audio controls preload="none" style="width: 220px;" src="../audio/lesson-03-relative-34-jiaren.mp3"></audio>
+
 ## Example dialogues
 
 ### Asking about a person's country
